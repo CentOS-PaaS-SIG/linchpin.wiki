@@ -1,4 +1,7 @@
 # Topics:
+* Linchpin Installation
+* Initialising workspace in Linchpin
+* Provisioning a workspace in Linchpin
 * Types of linchpin terminology, and workflow
 * Different types of linchpin pin files
 * LinchPin hooks and how to write a hook
