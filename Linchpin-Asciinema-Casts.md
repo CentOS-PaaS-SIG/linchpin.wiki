@@ -1,11 +1,9 @@
 # Topics:
 * Linchpin Installation
     * linchpin installation from source inside a virtual environment
-        * [![asciicast](https://asciinema.org/a/OYwCSfpkhBl4EJO4GcUQQxSXR.svg)] 
-          (https://asciinema.org/a/OYwCSfpkhBl4EJO4GcUQQxSXR)
+        * [![asciicast](https://asciinema.org/a/OYwCSfpkhBl4EJO4GcUQQxSXR.svg)](https://asciinema.org/a/OYwCSfpkhBl4EJO4GcUQQxSXR)
     * linchpin installation from PYPI inside a virtual environment
-        * [![asciicast](https://asciinema.org/a/d3j9fF9fUr9Udgu69LUUT1tiC.svg)] 
-          (https://asciinema.org/a/d3j9fF9fUr9Udgu69LUUT1tiC)
+        * [![asciicast](https://asciinema.org/a/d3j9fF9fUr9Udgu69LUUT1tiC.svg)](https://asciinema.org/a/d3j9fF9fUr9Udgu69LUUT1tiC)
 * Initialising workspace in Linchpin
 * Provisioning a workspace in Linchpin
 * Types of linchpin terminology, and workflow
