@@ -8,7 +8,8 @@
   * [![asciicast](https://asciinema.org/a/305857.svg)](https://asciinema.org/a/305857)
 * Provisioning and destroying a workspace in Linchpin
   * [![asciicast](https://asciinema.org/a/305865.svg)](https://asciinema.org/a/305865)
-* Types of linchpin terminology, and workflow
+* Introduction to linchpin terminology
+* Linchpin workflow
 * Different types of linchpin pin files
 * LinchPin hooks and how to write a hook
 * LinchPin command line basic operations
