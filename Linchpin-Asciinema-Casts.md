@@ -6,7 +6,8 @@
         * [![asciicast](https://asciinema.org/a/305849.svg)](https://asciinema.org/a/305849)
 * Initialising workspace in Linchpin
   * [![asciicast](https://asciinema.org/a/305857.svg)](https://asciinema.org/a/305857)
-* Provisioning a workspace in Linchpin
+* Provisioning and destroying a workspace in Linchpin
+  * [![asciicast](https://asciinema.org/a/305865.svg)](https://asciinema.org/a/305865)
 * Types of linchpin terminology, and workflow
 * Different types of linchpin pin files
 * LinchPin hooks and how to write a hook
