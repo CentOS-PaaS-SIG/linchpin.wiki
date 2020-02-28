@@ -18,6 +18,9 @@
 * LinchPin credential setup for OpenStack
 * LinchPin credential setup for AWS
 * LinchPin credential setup for GCE
+    * Step1 : [Creating a service account](https://cloud.google.com/iam/docs/creating-managing-service-accounts)
+    * Step2: [Creating key for service account](https://cloud.google.com/iam/docs/creating-managing-service-account-keys)
+    * Step3: Example usage of the key generated inside linchpin workspace
 * LinchPin credential setup for Beaker
 * LinchPin provisioning in OpenStack
 * LinchPin provisioning in AWS
