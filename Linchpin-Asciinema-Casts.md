@@ -1,5 +1,7 @@
 # Topics:
 * Linchpin Installation
+    * linchpin installation from source inside a virtual environment
+        * [![asciicast](https://asciinema.org/a/OYwCSfpkhBl4EJO4GcUQQxSXR.svg)](https://asciinema.org/a/OYwCSfpkhBl4EJO4GcUQQxSXR)
 * Initialising workspace in Linchpin
 * Provisioning a workspace in Linchpin
 * Types of linchpin terminology, and workflow
