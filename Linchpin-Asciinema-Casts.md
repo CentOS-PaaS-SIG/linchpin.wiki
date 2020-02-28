@@ -1,6 +1,6 @@
 # Topics:
 * Linchpin Installation
-    * linchpin installation from source inside a virtual environment
+    * linchpin installation from a source inside a virtual environment
         * [![asciicast](https://asciinema.org/a/305843.svg)](https://asciinema.org/a/305843)(https://asciinema.org/a/OYwCSfpkhBl4EJO4GcUQQxSXR)
     * linchpin installation from PYPI inside a virtual environment
         * [![asciicast](https://asciinema.org/a/305849.svg)](https://asciinema.org/a/305849)
@@ -12,9 +12,9 @@
 * Linchpin workflow
 * Different types of linchpin pin files
 * LinchPin hooks and how to write a hook
-* LinchPin command line basic operations
-* LinchPin fetch
-* LinchPin journal
+    * Linchpin init up destroy (refer linchpin provisioning and destroying )
+    * LinchPin fetch
+    * LinchPin journal
 * LinchPin credential setup for OpenStack
 * LinchPin credential setup for AWS
 * LinchPin credential setup for GCE
@@ -27,5 +27,4 @@
 * Linchpin Provisioning on Azure
 * Progress bar and multiprocessing in linchpin
     * [![asciicast](https://asciinema.org/a/RsdwOGUSKen3WIuW3OcKPbm2I.svg)] (https://asciinema.org/a/RsdwOGUSKen3WIuW3OcKPbm2I)
-
     * [![asciicast](https://asciinema.org/a/YVW1DoHiD2CAE7GUFTS1ScvsJ.svg)](https://asciinema.org/a/YVW1DoHiD2CAE7GUFTS1ScvsJ)
