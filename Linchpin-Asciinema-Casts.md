@@ -14,9 +14,9 @@
 * LinchPin hooks and how to write a hook
     * Linchpin init up destroy (refer linchpin provisioning and destroying )
     * LinchPin fetch
-        [![asciicast](https://asciinema.org/a/306699.svg)](https://asciinema.org/a/306699)
+        * [![asciicast](https://asciinema.org/a/306699.svg)](https://asciinema.org/a/306699)
     * LinchPin journal
-        [![asciicast](https://asciinema.org/a/306703.svg)](https://asciinema.org/a/306703)
+        * [![asciicast](https://asciinema.org/a/306703.svg)](https://asciinema.org/a/306703)
 * LinchPin credential setup for OpenStack
     * Refer: [Create openstack clouds.yaml ](https://docs.openstack.org/python-openstackclient/pike/configuration/index.html) 
 * LinchPin credential setup for AWS
@@ -28,6 +28,7 @@
 * LinchPin credential setup for Beaker
 * LinchPin provisioning in OpenStack
 * LinchPin provisioning in AWS 
+    * [![asciicast](https://asciinema.org/a/306717.svg)](https://asciinema.org/a/306717)
 * LinchPin provisioning in Libvirt
 * LinchPin provisioning in Beaker
 * LinchPin provisioning in GCE
