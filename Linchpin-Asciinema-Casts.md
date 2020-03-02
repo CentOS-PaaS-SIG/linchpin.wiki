@@ -31,6 +31,7 @@
     * [![asciicast](https://asciinema.org/a/306717.svg)](https://asciinema.org/a/306717)
 * LinchPin provisioning in Libvirt
 * LinchPin provisioning in Beaker
+    * [![asciicast](https://asciinema.org/a/306729.svg)](https://asciinema.org/a/306729)
 * LinchPin provisioning in GCE
 * Linchpin Provisioning on Azure
 * Progress bar and multiprocessing in linchpin
