@@ -1,7 +1,7 @@
 # Topics:
 * Linchpin Installation
     * linchpin installation from a source inside a virtual environment
-        * [![asciicast](https://asciinema.org/a/305843.svg)](https://asciinema.org/a/305843)(https://asciinema.org/a/OYwCSfpkhBl4EJO4GcUQQxSXR)
+        * [![asciicast](https://asciinema.org/a/305843.svg)](https://asciinema.org/a/305843)
     * linchpin installation from PYPI inside a virtual environment
         * [![asciicast](https://asciinema.org/a/305849.svg)](https://asciinema.org/a/305849)
 * Initialising workspace in Linchpin
