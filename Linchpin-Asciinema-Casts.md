@@ -20,13 +20,14 @@
 * LinchPin credential setup for OpenStack
     * Refer: [Create openstack clouds.yaml ](https://docs.openstack.org/python-openstackclient/pike/configuration/index.html) 
 * LinchPin credential setup for AWS
+    * Step1: [create AWS Security Access key ID](https://docs.aws.amazon.com/IAM/latest/UserGuide/id_credentials_access-keys.html)
+    * Step2: [Create a credential file in boto.ini format](https://boto3.amazonaws.com/v1/documentation/api/1.9.42/guide/configuration.html#aws-config-file)
 * LinchPin credential setup for GCE
     * Step1: [Creating a service account](https://cloud.google.com/iam/docs/creating-managing-service-accounts)
     * Step2: [Creating key for service account](https://cloud.google.com/iam/docs/creating-managing-service-account-keys)
-    * Step3: Example usage of the key generated inside linchpin workspace
 * LinchPin credential setup for Beaker
 * LinchPin provisioning in OpenStack
-* LinchPin provisioning in AWS
+* LinchPin provisioning in AWS 
 * LinchPin provisioning in Libvirt
 * LinchPin provisioning in Beaker
 * LinchPin provisioning in GCE
