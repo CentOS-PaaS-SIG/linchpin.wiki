@@ -11,7 +11,7 @@
 * Introduction to linchpin terminology
 * Linchpin workflow
 * Different types of linchpin pin files
-* LinchPin hooks and how to write a hook
+* Linchpin command line
     * Linchpin init up destroy (refer linchpin provisioning and destroying )
     * LinchPin fetch
         * [![asciicast](https://asciinema.org/a/306699.svg)](https://asciinema.org/a/306699)
