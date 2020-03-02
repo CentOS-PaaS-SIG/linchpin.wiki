@@ -18,9 +18,10 @@
     * LinchPin journal
         [![asciicast](https://asciinema.org/a/306703.svg)](https://asciinema.org/a/306703)
 * LinchPin credential setup for OpenStack
+    * Refer: [Create openstack clouds.yaml ](https://docs.openstack.org/python-openstackclient/pike/configuration/index.html) 
 * LinchPin credential setup for AWS
 * LinchPin credential setup for GCE
-    * Step1 : [Creating a service account](https://cloud.google.com/iam/docs/creating-managing-service-accounts)
+    * Step1: [Creating a service account](https://cloud.google.com/iam/docs/creating-managing-service-accounts)
     * Step2: [Creating key for service account](https://cloud.google.com/iam/docs/creating-managing-service-account-keys)
     * Step3: Example usage of the key generated inside linchpin workspace
 * LinchPin credential setup for Beaker
