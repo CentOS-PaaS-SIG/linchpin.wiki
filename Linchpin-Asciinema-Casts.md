@@ -14,6 +14,7 @@
 * LinchPin hooks and how to write a hook
     * Linchpin init up destroy (refer linchpin provisioning and destroying )
     * LinchPin fetch
+        [![asciicast](https://asciinema.org/a/306699.svg)](https://asciinema.org/a/306699)
     * LinchPin journal
 * LinchPin credential setup for OpenStack
 * LinchPin credential setup for AWS
