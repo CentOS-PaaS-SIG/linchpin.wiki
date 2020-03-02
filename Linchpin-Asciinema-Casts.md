@@ -26,6 +26,7 @@
     * Step1: [Creating a service account](https://cloud.google.com/iam/docs/creating-managing-service-accounts)
     * Step2: [Creating key for service account](https://cloud.google.com/iam/docs/creating-managing-service-account-keys)
 * LinchPin credential setup for Beaker
+    * Ref: [Beaker client config](https://beaker-project.org/docs/user-guide/bkr-client.html#installing-and-configuring-the-client)
 * LinchPin provisioning in OpenStack
 * LinchPin provisioning in AWS 
     * [![asciicast](https://asciinema.org/a/306717.svg)](https://asciinema.org/a/306717)
